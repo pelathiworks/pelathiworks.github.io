@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PelathiWorks: páginas web para negocios de barrio</title>
+<meta name="description" content="Páginas rápidas para negocios de barrio, con pedidos y turnos directo a tu teléfono. Desde $70.000, pago único.">
+<meta property="og:title" content="PelathiWorks: abrí también en internet">
+<meta property="og:type" content="website"><meta property="og:url" content="https://pelathiworks.github.io/"><meta property="og:image" content="https://pelathiworks.github.io/img/portada.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:description" content="Páginas para negocios de barrio, desde $70.000, pago único.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect y='10' width='32' height='22' rx='3' fill='%231D2459'/%3E%3Cpath d='M2 2h28l2 12H0z' fill='%23D63B1E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap">
+<style>
+:root{--cielo:#BDE0FB;--papel:#fff;--tinta:#1D2459;--suave:#525A8A;--rojo:#D63B1E;--rojo-s:#97240F;--vainilla:#F6D98B;--vainilla-s:#E3BD62;--linea:#CBD3EE;
+--letra-texto:"Bricolage Grotesque",system-ui,sans-serif;--acento:var(--rojo);--sobre-acento:#fff;--borde-suave:var(--linea)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 1.1rem/1.55 var(--letra-texto)}
+img,svg{display:block;max-width:100%}a{color:inherit}p,h1,h2,h3{margin:0}
+h1,h2{font-weight:800;line-height:.98;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(2.2rem,8vw,3.6rem)}
+:focus-visible{outline:3px solid var(--rojo);outline-offset:3px;border-radius:4px}
+.envase{width:min(100% - 2.5rem,70rem);margin-inline:auto}
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3.1rem;padding:.8rem 1.4rem;border-radius:.6rem;border:0;font:600 1.05rem/1 var(--letra-texto);text-decoration:none;cursor:pointer}
+.boton svg{width:1.2rem;height:1.2rem}
+.boton--lleno{background:var(--rojo);color:#fff;box-shadow:0 .3rem 0 var(--rojo-s);transition:transform .12s,box-shadow .12s}
+.boton--lleno:hover{transform:translateY(-2px);box-shadow:0 .45rem 0 var(--rojo-s)}.boton--lleno:active{transform:translateY(.2rem);box-shadow:0 .1rem 0 var(--rojo-s)}
+.boton--borde{border:2px solid var(--tinta);background:none}.boton--borde:hover{background:var(--tinta);color:#fff}
+.directo{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1.4rem;margin-top:1.6rem}.mail{font-weight:600;text-underline-offset:.25em}.copiar{border:0;background:none;padding:.6rem 0;font:600 1rem var(--letra-texto);color:var(--tinta);text-decoration:underline;text-underline-offset:.25em;cursor:pointer;justify-self:start}.copiar[hidden]{display:none}
+.boton--texto{padding-inline:.4rem;text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:2px}
+/* la cuadra */
+.calle{background:var(--cielo)}
+.calle header{display:flex;justify-content:space-between;align-items:center;padding-block:1.2rem}
+.marca{font-weight:800;font-size:1.3rem;letter-spacing:-.03em;text-decoration:none}
+.calle header a:last-child{font-weight:600}
+h1{font-size:clamp(3.3rem,14.5vw,7.4rem);margin-top:1.4rem;max-width:9ch}
+.intro{display:grid;gap:1.4rem;padding-bottom:3rem}
+.intro p{font-size:1.2rem;max-width:36ch}
+.acciones{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin-top:1.3rem}
+.cuadra{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:2.2rem .9rem;align-items:start}
+.local a{display:block;text-decoration:none}
+.cartel{display:grid;place-items:center;text-align:center;background:var(--a);color:#fff;font-weight:800;font-size:1rem;line-height:1.05;letter-spacing:-.02em;min-height:3.4rem;padding:.4rem;border-radius:.4rem .4rem 0 0}
+.toldo{display:block;position:relative;z-index:2;height:2.4rem;margin-inline:-.35rem;background:repeating-linear-gradient(90deg,var(--a) 0 12.5%,var(--b) 12.5% 25%);
+-webkit-mask:radial-gradient(circle at 50% 0,#000 69%,transparent 71%) 0 100%/12.5% 1rem repeat-x,linear-gradient(#000 0 0) 0 0/100% 1.45rem no-repeat;mask:radial-gradient(circle at 50% 0,#000 69%,transparent 71%) 0 100%/12.5% 1rem repeat-x,linear-gradient(#000 0 0) 0 0/100% 1.45rem no-repeat}
+.vidriera{display:block;position:relative;overflow:hidden;margin-top:-1rem;border:.45rem solid var(--a);border-top:0;aspect-ratio:480/760;background:#fff}
+.vidriera img{width:100%;height:100%;object-fit:cover;object-position:50% 0;padding-top:.7rem;transition:transform .35s ease}
+.local a:hover img{transform:scale(1.04)}
+.persiana{position:absolute;inset:0;transform:translateY(-101%);background:repeating-linear-gradient(#C9CFDA 0 .5rem,#A9B1C0 .5rem .6rem,#DDE2EA .6rem .7rem)}
+.pie-local{display:block;font-size:.92rem;line-height:1.3;padding:.7rem .2rem 0;color:var(--tinta)}
+.pie-local b{display:block;font-weight:800;font-size:1.08rem}
+.vereda{height:4.2rem;margin-top:1.6rem;border-top:.5rem solid #A9AEBF;background-color:var(--vainilla);background-image:linear-gradient(90deg,var(--vainilla-s) 2px,transparent 2px),linear-gradient(var(--vainilla-s) 2px,transparent 2px),repeating-linear-gradient(90deg,transparent 0 .52rem,rgba(190,140,40,.28) .52rem .64rem);background-size:3.2rem 100%,100% 1.85rem,auto}
+.nota-calle{padding-top:1.4rem;font-weight:600;max-width:40ch}
+/* secciones */
+section{padding-block:4.8rem}
+.trae dl{margin:2.2rem 0 0;display:grid;gap:0}
+.trae dl div{display:grid;gap:.2rem;padding:1.1rem 0;border-top:2px solid var(--tinta)}
+.trae dt{font-weight:800;font-size:1.3rem;letter-spacing:-.02em;line-height:1.15}.trae dd{margin:0;color:var(--suave);max-width:52ch}
+.precio{background:var(--rojo);color:#fff}
+.precio .envase{display:grid;gap:2.4rem;align-items:center}
+.precio p{max-width:38ch;margin-top:1rem;font-size:1.15rem}
+.boleta{background:#fff;color:var(--tinta);padding:1.8rem 1.5rem 2.6rem;font-size:1.05rem;transform:rotate(1.2deg);justify-self:center;width:min(100%,25rem);
+-webkit-mask:conic-gradient(from -45deg at bottom,transparent,#000 1deg 89deg,transparent 90deg) 50% 100%/1.2rem 100%;mask:conic-gradient(from -45deg at bottom,transparent,#000 1deg 89deg,transparent 90deg) 50% 100%/1.2rem 100%}
+.boleta table{width:100%;border-collapse:collapse}.boleta td{padding:.65rem 0;border-bottom:2px dotted var(--linea);vertical-align:top}.boleta td+td{text-align:right;font-weight:600;padding-left:1rem}
+.boleta .total{font-weight:800;font-size:clamp(3.2rem,15vw,4.4rem);letter-spacing:-.05em;line-height:1;margin:0}.boleta .desde{margin:0;font-size:1rem;font-weight:600}
+.boleta .unico{margin:.2rem 0 1rem;font-weight:600;font-size:1.05rem}
+.pasos ol{list-style:none;counter-reset:p;margin:2.4rem 0 0;padding:0;display:grid;gap:2rem}
+.pasos li{counter-increment:p;display:grid;grid-template-columns:3.6rem 1fr;column-gap:.6rem;align-items:start}
+.pasos li::before{content:counter(p);grid-row:span 2;font-weight:800;font-size:4rem;line-height:.8;color:var(--rojo)}
+.pasos h3{font-size:1.35rem;line-height:1.15;letter-spacing:-.02em}.pasos p{color:var(--suave);max-width:38ch;margin-top:.3rem}
+.yo{background:var(--vainilla)}.yo .envase{display:grid;gap:1.4rem}.yo p{font-size:1.3rem;line-height:1.45;max-width:34ch}.yo p+p{font-size:1.1rem;margin-top:1rem;max-width:44ch}
+.contacto{background:var(--cielo)}.contacto .envase{display:grid;gap:2rem}
+.contacto .bajada{margin-top:1rem;max-width:34ch;font-size:1.15rem}
+form{background:#fff;padding:1.6rem 1.3rem;border-radius:.8rem;display:grid;gap:1.2rem}form>*{min-width:0}
+fieldset{border:0;margin:0;padding:0;min-width:0}legend,.campo span{display:block;font-weight:600;margin-bottom:.45rem;padding:0}
+.campo input{width:100%;min-height:3rem;border:2px solid var(--linea);border-radius:.6rem;padding:.5rem .8rem;font:400 1.05rem var(--letra-texto);color:var(--tinta)}
+.campo input:focus{outline:0;border-color:var(--rojo)}::placeholder{color:#6C739C}
+.fichas{display:flex;flex-wrap:wrap;gap:.5rem}.ficha{position:relative}.ficha input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.ficha span{display:block;padding:.65rem .95rem;line-height:1.1;border:2px solid var(--linea);border-radius:.6rem;font-weight:600}
+.ficha input:checked+span{background:var(--tinta);border-color:var(--tinta);color:#fff}.ficha input:focus-visible+span{outline:3px solid var(--rojo);outline-offset:2px}
+.chico{font-size:.95rem;color:var(--suave)}
+footer{background:var(--tinta);color:#fff;padding-block:2rem}footer .envase{display:flex;flex-wrap:wrap;gap:.4rem 2rem;justify-content:space-between}
+@media (min-width:52rem){
+.intro{grid-template-columns:1.5fr 1fr;align-items:end;gap:3rem;padding-bottom:3.4rem}
+.cuadra{grid-template-columns:repeat(4,1fr);gap:1.6rem}.cartel{font-size:1.2rem;min-height:3.6rem}.vidriera{aspect-ratio:480/660}
+section{padding-block:6.5rem}
+.trae .envase{display:grid;grid-template-columns:1fr 1.4fr;gap:4rem}.trae dl{margin:0}
+.trae dl div{grid-template-columns:1fr 1.25fr;gap:1.5rem}
+.precio .envase{grid-template-columns:1.1fr 1fr}.pasos ol{grid-template-columns:repeat(3,1fr);gap:2.5rem}
+.yo .envase{grid-template-columns:1fr 1.4fr;gap:4rem}.contacto .envase{grid-template-columns:1fr 1.1fr;gap:4rem;align-items:start}form{padding:2.2rem}}
+@media (prefers-reduced-motion:no-preference){
+.persiana{animation:abre .9s cubic-bezier(.6,0,.2,1) both}.local:nth-child(1) .persiana{animation-delay:.25s}.local:nth-child(2) .persiana{animation-delay:.45s}.local:nth-child(3) .persiana{animation-delay:.65s}.local:nth-child(4) .persiana{animation-delay:.85s}
+@keyframes abre{from{transform:none}to{transform:translateY(-101%)}}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="calle"><div class="envase">
+  <header><a class="marca" href="#">PelathiWorks</a><a href="#contacto">Escribime</a></header>
+  <main id="inicio">
+  <div class="intro"><h1>Abrí también en internet</h1>
+    <div><p>Hago páginas para negocios de barrio: rápidas, pensadas para el celular y con los pedidos o turnos directo a tu teléfono.</p>
+    <div class="acciones"><a class="boton boton--lleno" href="#contacto">Quiero mi página</a><a class="boton boton--texto" href="#precio">Desde $70.000</a></div></div></div>
+  <ul class="cuadra" id="ejemplos" aria-label="Páginas de ejemplo"><li class="local" style="--a:#2F4FC6;--b:#FFE99A"><a href="ejemplos/merengue-torcido/index.html">
+  <span class="cartel">Merengue Torcido</span><span class="toldo"></span>
+  <span class="vidriera"><img src="img/merengue-torcido.webp" width="480" height="800" alt="Página de ejemplo de Pastelería Merengue Torcido"><i class="persiana"></i></span>
+  <span class="pie-local"><b>Pastelería</b>Encargo de tortas</span></a></li><li class="local" style="--a:#8E1B26;--b:#FBF7F0"><a href="ejemplos/don-filoso/index.html">
+  <span class="cartel">Don Filoso</span><span class="toldo"></span>
+  <span class="vidriera"><img src="img/don-filoso.webp" width="480" height="800" alt="Página de ejemplo de Barbería Don Filoso"><i class="persiana"></i></span>
+  <span class="pie-local"><b>Barbería</b>Reserva de turnos</span></a></li><li class="local" style="--a:#0F7C78;--b:#FFC94A"><a href="ejemplos/cuatro-patas-y-media/index.html">
+  <span class="cartel">Cuatro Patas y Media</span><span class="toldo"></span>
+  <span class="vidriera"><img src="img/cuatro-patas-y-media.webp" width="480" height="800" alt="Página de ejemplo de Veterinaria Cuatro Patas y Media"><i class="persiana"></i></span>
+  <span class="pie-local"><b>Veterinaria</b>Urgencias 24 horas</span></a></li><li class="local" style="--a:#6B3D55;--b:#C9D6C5"><a href="ejemplos/salvia-y-ciruela/index.html">
+  <span class="cartel">Salvia y Ciruela</span><span class="toldo"></span>
+  <span class="vidriera"><img src="img/salvia-y-ciruela.webp" width="480" height="800" alt="Página de ejemplo de Estética Salvia y Ciruela"><i class="persiana"></i></span>
+  <span class="pie-local"><b>Estética</b>Reserva de turnos</span></a></li></ul>
+  </main></div>
+  <div class="vereda" aria-hidden="true"></div>
+</div>
+<div class="envase"><p class="nota-calle">Los cuatro negocios son inventados. Las páginas funcionan: entrá a una y probá hacer un pedido.</p></div>
+
+<section class="trae"><div class="envase"><h2>Lo que trae tu página</h2>
+<dl>
+<div><dt>Pedidos y turnos ordenados</dt><dd>El cliente completa tres datos y te llega el mensaje ya escrito, sin idas y vueltas.</dd></div>
+<div><dt>Tus fotos y tus precios</dt><dd>Con tus colores y tu estilo, para que se note que es tu local.</dd></div>
+<div><dt>Tus reseñas de Google</dt><dd>Las reales, tal cual las escribieron tus clientes.</dd></div>
+<div><dt>Horarios y mapa</dt><dd>Avisa si estás abierto en ese momento y cómo llegar.</dd></div>
+<div><dt>Liviana</dt><dd>Abre rápido aunque el cliente esté en la calle, con poca señal.</dd></div>
+</dl></div></section>
+
+<section class="precio" id="precio"><div class="envase"><div><h2>Un pago y es tuya</h2><p>La página queda a nombre de tu negocio. El dominio lo pagás vos y yo te lo configuro. Cambios chicos durante el primer mes, incluidos.</p><p>Si tu negocio necesita algo más grande, te digo el precio antes de empezar.</p></div>
+<div class="boleta"><p class="desde">Desde</p><p class="total">$70.000</p><p class="unico">Pago único</p>
+<table><tr><td>Diseño con tu estilo</td><td>incluido</td></tr><tr><td>Formulario de pedidos o turnos</td><td>incluido</td></tr><tr><td>Puesta online</td><td>incluida</td></tr><tr><td>Dominio (tunegocio.com.ar)</td><td>aparte, a costo</td></tr></table></div>
+</div></section>
+
+<section class="pasos"><div class="envase"><h2>Primero la ves, después decidís</h2>
+<ol><li><h3>Me contás de tu negocio</h3><p>Con tu Instagram me alcanza para arrancar.</p></li>
+<li><h3>Te muestro una maqueta</h3><p>Con tus datos y tus fotos, en celular y en computadora.</p></li>
+<li><h3>Si te gusta, la pongo online</h3><p>Ahí recién la pagás. Si no te gusta, no me debés nada.</p></li></ol></div></section>
+
+<section class="yo"><div class="envase"><h2>Soy Thiago</h2><div><p>PelathiWorks soy yo: el que te contesta, el que diseña la página y el que la pone online.</p>
+<p>Busco negocios con clientes contentos que en internet solo aparecen en Instagram. Trabajo desde Argentina y todo se arregla por mensaje.</p></div></div></section>
+
+<section class="contacto" id="contacto"><div class="envase"><div><h2>Contame de tu negocio</h2><p class="bajada">Te respondo con una maqueta o con una pregunta.</p><p class="directo"><a class="boton boton--borde" href="https://www.instagram.com/pelathiworks/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>Escribime en Instagram</a><a class="mail" href="mailto:pelathiworks@gmail.com">pelathiworks@gmail.com</a></p></div>
+<form id="f" data-saludo="Hola Thiago! Quiero una página para mi negocio."><fieldset data-linea="Rubro"><legend>Rubro</legend><div class="fichas"><label class="ficha"><input type="radio" name="rubro" value="Comida" checked><span>Comida</span></label><label class="ficha"><input type="radio" name="rubro" value="Barbería"><span>Barbería</span></label><label class="ficha"><input type="radio" name="rubro" value="Estética"><span>Estética</span></label><label class="ficha"><input type="radio" name="rubro" value="Veterinaria"><span>Veterinaria</span></label><label class="ficha"><input type="radio" name="rubro" value="Otro"><span>Otro</span></label></div></fieldset><label class="campo" data-linea="Negocio"><span>Negocio</span><input name="negocio" type="text" maxlength="80" placeholder="¿Cómo se llama?" required></label><label class="campo" data-linea="Instagram"><span>Instagram</span><input name="instagram" type="text" maxlength="80" placeholder="@tunegocio" required></label><button class="boton boton--lleno" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 7 9 6.5L21 7"/></svg>Mandar por mail</button><p class="chico" id="n" role="status">Se abre tu mail con el mensaje escrito y lo mandás vos. Esta página no guarda nada.</p><button class="copiar" id="copiar" type="button" hidden>Copiar el mensaje</button></form>
+</div></section>
+<footer><div class="envase"><b>PelathiWorks</b><a href="https://www.instagram.com/pelathiworks/" target="_blank" rel="noopener">@pelathiworks</a><a href="mailto:pelathiworks@gmail.com">pelathiworks@gmail.com</a></div></footer>
+<script>
+var f=document.getElementById("f"),n=document.getElementById("n"),k=document.getElementById("copiar"),mail="pelathiworks@gmail.com";
+function texto(){return f.dataset.saludo+"\n"+[].map.call(f.querySelectorAll("[data-linea]"),function(c){return c.dataset.linea+": "+(c.querySelector("input:checked")||c.querySelector("input")).value.trim()}).join("\n")}
+f.addEventListener("submit",function(ev){ev.preventDefault();
+location.href="mailto:"+mail+"?subject="+encodeURIComponent("Quiero una página para "+f.elements.negocio.value.trim())+"&body="+encodeURIComponent(texto().replace(/\n/g,"\r\n"));
+n.textContent="Si no se abrió tu mail, copiá el mensaje y mandalo a "+mail+".";k.hidden=false});
+k.addEventListener("click",function(){navigator.clipboard.writeText(texto()).then(function(){k.textContent="Copiado"},function(){k.textContent="No se pudo copiar"})});
+addEventListener("load",function(){document.documentElement.setAttribute("data-alto",document.documentElement.scrollHeight)});
+</script>
+</body></html>
